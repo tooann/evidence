@@ -1,0 +1,27 @@
+{
+  "name": "evidence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence QA - evidence-grounded clinical literature QA (learning project)",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present run build",
+    "dev": "pnpm -r --parallel --if-present run dev",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "lint": "eslint .",
+    "test": "pnpm -r --if-present run test",
+    "db:generate": "pnpm --filter @evidence/db db:generate",
+    "db:migrate": "pnpm --filter @evidence/db db:migrate"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "eslint": "10.17.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

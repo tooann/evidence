@@ -1,0 +1,23 @@
+{
+  "name": "@evidence/worker",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/main.js",
+    "dev": "tsc -p tsconfig.json && node dist/main.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@evidence/db": "workspace:*",
+    "@evidence/pipeline": "workspace:*",
+    "dotenv": "18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
